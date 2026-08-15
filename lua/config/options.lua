@@ -1,3 +1,6 @@
+-- Codificacion
+--vim.opt.encoding="utf-8"
+
 -- Números de linea.
 vim.opt.number = true
 vim.opt.relativenumber = true
